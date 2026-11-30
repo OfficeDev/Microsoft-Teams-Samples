@@ -50,6 +50,8 @@
   },
   "overrides": {
     "websocket-driver": "0.7.5",
-    "shell-quote": "1.11.0"
+    "shell-quote": "1.11.0",
+    "jsonpath": "1.3.0",
+    "underscore": "1.13.8"
   }
 }
