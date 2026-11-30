@@ -59,6 +59,9 @@ Bot Framework 4.17.1 or later permits the pinned jsonpickle 3.x dependency. Keep
 `poetry export --without-hashes -f requirements.txt -o src/requirements.txt`.
 Keep h11 at 0.16.0 or later to reject malformed HTTP chunk terminators, and
 httpcore at 1.0.9 or later because older releases constrain h11 below the fix.
+Keep PyJWT at 2.15.0 or later for public-key confusion protections, and certifi at
+2026.10.19 or later to exclude the compromised emSign root while retaining
+unaffected trust roots.
 jsonpickle is an object deserializer, not a safe parser for untrusted JSON: only
 deserialize bot state from trusted storage, never user-supplied payloads.
 
