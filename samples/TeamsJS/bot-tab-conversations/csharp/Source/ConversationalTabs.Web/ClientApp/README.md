@@ -2,6 +2,9 @@
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
+Use Node.js 18 or later (Node.js 22 recommended). The development dependencies
+override legacy tar 6 with patched tar 7 to prevent unsafe archive extraction.
+
 ## Available Scripts
 
 In the project directory, you can run:

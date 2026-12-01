@@ -90,7 +90,12 @@
     "eslint-plugin-sonarjs": "^0.15.0",
     "webpack": "^5.76.0"
   },
+  "engines": {
+    "node": ">=18"
+  },
   "overrides": {
+    "tar@6": "7.5.23",
+    "body-parser@1": "1.20.3",
     "axios@<1.0.0": "0.35.0",
     "webpack@^5.0.0": "$webpack",
     "handlebars": "4.7.10",
