@@ -11,7 +11,8 @@
     "source-map-js": "1.2.4",
     "form-data@^3.0.0": "3.0.5",
     "shell-quote": "1.11.0",
-    "websocket-driver": "0.7.5"
+    "websocket-driver": "0.7.5",
+    "node-forge": "1.4.4"
   },
   "dependencies": {
     "@azure/msal-browser": "^2.11.0",

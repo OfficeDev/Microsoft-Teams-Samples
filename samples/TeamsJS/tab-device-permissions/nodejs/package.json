@@ -66,6 +66,7 @@
     "react-dev-utils": {
       "shell-quote": "1.11.0"
     },
-    "websocket-driver": "0.7.5"
+    "websocket-driver": "0.7.5",
+    "node-forge": "1.4.4"
   }
 }

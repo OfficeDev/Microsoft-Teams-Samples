@@ -15,7 +15,8 @@
     "shell-quote": "1.11.0",
     "fast-xml-parser@^4.0.0": "4.5.7",
     "websocket-driver": "0.7.5",
-    "axios": "$axios"
+    "axios": "$axios",
+    "node-forge": "1.4.4"
   },
   "dependencies": {
     "@fluentui/react-components": "^9.18.0",

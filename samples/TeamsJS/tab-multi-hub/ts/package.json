@@ -8,7 +8,10 @@
     "form-data@^3.0.0": "3.0.5",
     "@babel/traverse": "7.23.2",
     "shell-quote": "1.11.0",
-    "websocket-driver": "0.7.5"
+    "websocket-driver": "0.7.5",
+    "ws@^7": "7.5.14",
+    "ws@^8": "8.23.0",
+    "node-forge": "1.4.4"
   },
   "dependencies": {
     "@azure/msal-browser": "^2.11.0",
