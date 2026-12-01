@@ -27,7 +27,7 @@ This sample application provides a comprehensive guide for developing a personal
 ![Tab Personal QuickstartGif](Images/7.gif)
 
 ## Prerequisites
--  [Python 3.8+](https://python.org/en/download/)
+-  [Python 3.9.2+](https://python.org/en/download/) (required by the patched cryptography and pyOpenSSL dependencies)
 
 -  [M365 developer account](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/build-and-test/prepare-your-o365-tenant) or access to a Teams account with the appropriate permissions to install an app.
 - [dev tunnel](https://learn.microsoft.com/en-us/azure/developer/dev-tunnels/get-started?tabs=windows) or [Ngrok](https://ngrok.com/download) (For local environment testing) latest version (any other tunneling software can also be used)
