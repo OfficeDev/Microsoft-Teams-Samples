@@ -22,10 +22,16 @@ This sample application facilitates live coding interviews in Microsoft Teams us
 
 Use npm 8.3 or later to enforce the security overrides. Keep loader-utils and
 form-data on their consumer-specific major versions. The scoped immer 9.x
-override patches react-dev-utils without migrating this sample to webpack 5.
+override patches react-dev-utils. React Scripts 5 and webpack 5 replace the
+legacy dev-server dependency chain containing the unpatched `ip` package.
+CRACO applies the Node polyfills previously supplied by webpack 4 so the
+existing Fluid/Live Share SDKs continue to work in the browser. Use the npm
+start, build, and test scripts so this configuration is loaded.
 The existing Northstar/React peer mismatch requires `npm ci --legacy-peer-deps`;
 this preserves the legacy peer graph but still enforces the security overrides.
 Preserve lockfile version 3 when regenerating it.
+Keep `@svgr/webpack` on 6.5.1 and SVGO on patched 2.x releases; forcing SVGO 2
+under the old SVGR 5 plugin is not API-compatible.
 Keep the tar 7.5.19 and websocket-driver 0.7.5 overrides to enforce the patched
 transitive versions. The tar override requires Node.js 18 or later.
 Keep jsrsasign at 11.1.1 or later for both Fluid token-generation consumers.

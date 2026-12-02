@@ -47,6 +47,8 @@
     },
     "overrides": {
         "@xmldom/xmldom": "0.8.15",
-        "axios": "$axios"
+        "axios": "$axios",
+        "lodash": "^4.18.1",
+        "underscore": "^1.13.8"
     }
 }

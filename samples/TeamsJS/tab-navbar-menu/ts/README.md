@@ -20,17 +20,18 @@ urlFragment: officedev-microsoft-teams-samples-tab-navbar-menu-ts
 
 The scoped `react-dev-utils` override replaces its pinned vulnerable
 `shell-quote` with 1.11.0. Preserve this override when updating dependencies.
-The scoped immer 9.x override patches react-dev-utils without a webpack major
-upgrade. Preserve the consumer-specific loader-utils 2.x and form-data 3.x
-security overrides as well. Use npm 8.3 or later and `npm ci`; refresh the
+React Scripts 5 replaces the legacy dev-server dependency chain containing the
+unpatched `ip` package. Preserve the consumer-specific loader-utils 2.x and
+form-data 3.x security overrides as well. Use npm 8.3 or later and
+`npm ci --legacy-peer-deps`; refresh the
 version 3 lockfile with
-`npm install --package-lock-only --lockfile-version=3 --ignore-scripts`.
+`npm install --package-lock-only --lockfile-version=3 --ignore-scripts --legacy-peer-deps`.
 Keep websocket-driver at 0.7.5 and tar at 7.5.23 or later in their respective
 compatible release lines. The patched tar dependency requires Node.js 18 or later.
 
-Preserve the scoped `workbox-build` override to Rollup 2.80.0. Rollup 1.x has no
-fix for the path-traversal vulnerability; the override keeps this sample on
-react-scripts 4 while retaining Workbox service-worker generation.
+Preserve the scoped `workbox-build` override to Rollup 2.80.0 for patched
+service-worker generation. Keep `@svgr/webpack` on 6.5.1 and SVGO on patched
+2.x releases; forcing SVGO 2 under the old SVGR 5 plugin is not API-compatible.
 
 This Microsoft Teams sample application showcases the implementation of a navbar menu in personal tabs, providing users with quick access to multiple actions and an overflow menu for additional options. Tailored for mobile clients, it enhances usability and improves navigation within the app, making it easier to manage tasks and access features efficiently.
 
