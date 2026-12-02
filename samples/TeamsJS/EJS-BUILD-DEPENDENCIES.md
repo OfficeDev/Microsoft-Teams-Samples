@@ -21,6 +21,37 @@ plugin/Rollup combinations (1.4.2/1.32.1 and 2.2.3/2.67.0) were also checked
 with shared modules, workers, and dynamic imports. The bulk-meetings
 2.2.3/2.80.0 combination was checked with the same execution cases.
 
+## Related dependency security overrides
+
+The affected TeamsJS samples retain their build-tool versions and use npm
+overrides for patched transitive dependencies. Keep these overrides when
+regenerating lockfiles:
+
+| Dependency | Pinned version(s) |
+| --- | --- |
+| Rollup | 2.80.0 |
+| node-fetch | 2.7.0 (CommonJS-compatible 2.x consumers) |
+| Immutable | 3.8.4 and 4.3.9, selected by the consumer's existing major |
+| lodash / lodash.template | 4.18.1 |
+| ws | 7.5.14 and 8.23.0, selected by the consumer's existing major |
+| tar-fs | 2.1.5 |
+| node-forge | 1.4.4 |
+| socket.io-parser | 4.2.6 (4.x consumers only) |
+| minimatch | 3.1.5, 5.1.9 and 9.0.9, selected by the consumer's existing major |
+
+The graph-rsc sample also requires Axios 1.21.1 or later in the 1.x line.
+The UI templates sample maintains both npm overrides and Yarn resolutions;
+keep its node-forge entries synchronized in both lockfiles.
+
+Workbox 5 consumers in audio-state and live-code-interview move from Rollup 1
+to 2.80.0 because the path-traversal fix has no Rollup 1 backport. The audio-state
+production build and Workbox service-worker generation work with this combination.
+The lodash.template 4.18.1 pin includes identifier validation for template
+variables and imports; legacy gulp-util rendering was checked with this version.
+Legacy selfsigned certificate generation was also checked with node-forge 1.4.4.
+These are targeted fixes, not a claim that the full legacy dependency trees are
+free of other advisories.
+
 Lockfiles retain their existing formats. Regeneration also reconciles existing
 manifest/lock drift for the sidepanel HTTP proxy, audio-state/tag Teams SDKs,
 and C# incoming-webhook React dependencies. The bulk-meetings lockfile honors

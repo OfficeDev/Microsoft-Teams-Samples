@@ -43,7 +43,8 @@
         "restify": {
             "find-my-way": "^8.2.2"
         },
-        "form-data@^2.0.0": "2.5.6"
+        "form-data@^2.0.0": "2.5.6",
+        "socket.io-parser@^4": "4.2.6"
     },
     "devDependencies": {
         "esbuild": "^0.18.20",

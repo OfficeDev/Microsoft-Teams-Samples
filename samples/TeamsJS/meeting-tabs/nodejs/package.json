@@ -13,12 +13,12 @@
       "ejs": "3.1.10"
     },
     "websocket-driver": "0.7.5",
-    "node-forge": "^1.4.3",
+    "rollup": "2.80.0",
+    "node-forge": "1.4.4",
     "nanoid@^3.0.0": "^3.3.18",
     "lodash": "^4.18.1",
     "svgo": "^2.8.4",
-    "@svgr/webpack": "6.5.1",
-    "rollup": "^2.79.2"
+    "@svgr/webpack": "6.5.1"
   },
   "dependencies": {
     "@fluentui/react-components": "^9.0.0-rc.10",
