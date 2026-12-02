@@ -18,12 +18,14 @@
   "author": "Microsoft",
   "license": "MIT",
   "overrides": {
+    "axios@1": "1.16.0",
+    "body-parser": "$body-parser",
     "form-data@^2.0.0": "2.5.6",
     "form-data@^4.0.0": "4.0.6"
   },
   "dependencies": {
     "azure-storage": "^2.10.4",
-    "body-parser": "^1.19.0",
+    "body-parser": "1.20.3",
     "botbuilder": "^4.20.0",
     "botframework-connector": "^4.20.0",
     "botframework-schema": "^4.20.0",

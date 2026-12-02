@@ -11,7 +11,7 @@
   "license": "ISC",
   "dependencies": {
     "@azure/msal-node": "^1.4.0",
-    "axios": "^1.5.1",
+    "axios": "1.16.0",
     "dotenv": "^8.2.0",
     "esbuild": "^0.18.1",
     "express": "^4.17.1",
@@ -28,6 +28,7 @@
     "q": "^1.5.1"
   },
   "overrides": {
+    "form-data@4": "4.0.6",
     "form-data@2": "^2.5.4"
   }
 }

@@ -55,6 +55,7 @@
   },
   "homepage": ".",
   "overrides": {
+    "axios@1": "1.16.0",
     "form-data@3": "^3.0.4",
     "fast-xml-parser@4": "4.5.4",
     "shell-quote": "1.12.0",

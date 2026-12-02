@@ -21,7 +21,11 @@
         "office-addin-dev-settings": "^3.1.1",
         "ncp": "^2.0.0"
     },
+    "engines": {
+        "node": ">=18"
+    },
     "overrides": {
+        "tar@6": "7.5.23",
         "handlebars": "4.7.10",
         "axios@0": "0.32.0"
     }

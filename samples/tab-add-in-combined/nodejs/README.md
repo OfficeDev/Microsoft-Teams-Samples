@@ -39,10 +39,10 @@ Interaction with the tab:
 
 ## Prerequisites
 
-- [NodeJS](https://nodejs.org/en/), version 16.x.x or 18.x.x.
+- [NodeJS](https://nodejs.org/en/), version 18 or later (Node.js 22 recommended).
 - [npm](https://www.npmjs.com/) (installed with NodeJS)
 
-    **Note:** This sample was developed with NodeJS version 16.13.2 and npm version 8.1.2. It should work with most NodeJS versions in the 16.x.x, 18.x.x, 20.x.x, and 22.x.x ranges, but there are some exceptions to this. It does not work on NodeJS 16.16.0.
+    **Note:** The development dependencies override legacy tar 6 with patched tar 7, which requires Node.js 18 or later.
 
 - [Teams](https://teams.microsoft.com) Microsoft Teams is installed and you have an account.
 - [Visual Studio Code](https://code.visualstudio.com/)
