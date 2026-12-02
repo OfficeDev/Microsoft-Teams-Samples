@@ -44,6 +44,9 @@
     "decode-uri-component": "0.5.1",
     "qs": "6.17.1",
     "requirejs": "2.3.8",
+    "node-forge": "^1.4.3",
+    "lodash": "^4.18.1",
+    "svgo": "^2.8.4",
     "lodash.template": "4.18.1"
   }
 }

@@ -29,6 +29,10 @@ major version across both consumers. Check `npm ci` and
 `yarn install --frozen-lockfile` separately.
 Keep Babel Traverse at 7.23.2 or later in the compatible 7.x line in both graphs.
 Keep websocket-driver at 0.7.5 or later in the compatible 0.7.x line in both graphs.
+Keep node-forge on 1.4.3+, Lodash on 4.18.1+, and Nanoid on patched 3.x
+releases (3.3.18+) to retain CommonJS compatibility. Upgrade `@svgr/webpack`
+to 6.5.1 alongside SVGO 2.8.4+; SVGR 5 expects the incompatible SVGO 1 API.
+Use `npm ci --legacy-peer-deps` for this sample's existing React peer graph.
 
  ## Included Features
 * Tabs

@@ -49,9 +49,13 @@ tree (including vulnerable Swiper). Local builds, app packaging, and the
 Docker/Azure deployment options below do not require that deployment plugin.
 If adding automated publishing, use maintained tooling rather than restoring
 the obsolete plugin and its embedded dependencies.
-Validate with `npm ci`, `npx gulp build`, and `npx gulp manifest` after configuring
-the environment below. If the ngrok binary download is unavailable, use
-`npm ci --ignore-scripts` for build validation and the external dev tunnel option.
+The ngrok dependency is aliased to the API-compatible `@expo/ngrok` wrapper,
+which ships platform binaries as npm packages rather than downloading and
+unpacking them with the unpatched `extract-zip` package. Existing YoTeams
+tunnel tasks and environment settings are unchanged; an external dev tunnel
+remains an alternative.
+Validate with `npm ci --legacy-peer-deps`, `npx gulp build`, and
+`npx gulp manifest` after configuring the environment below.
 
 All required source code are located in the `./src` folder:
 

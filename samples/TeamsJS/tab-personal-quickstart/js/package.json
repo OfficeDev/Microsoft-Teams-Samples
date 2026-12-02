@@ -6,7 +6,10 @@
   },
   "private": true,
   "overrides": {
-    "underscore": "1.13.8"
+    "underscore": "1.13.8",
+    "node-forge": "^1.4.3",
+    "svgo": "^2.8.4",
+    "@svgr/webpack": "6.5.1"
   },
   "dependencies": { 
     "@fluentui/react-components": "^9.0.0-rc.10",

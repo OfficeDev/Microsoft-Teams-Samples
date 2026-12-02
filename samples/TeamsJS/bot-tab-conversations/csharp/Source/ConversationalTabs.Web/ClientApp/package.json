@@ -75,7 +75,12 @@
     "@types/lodash": "^4.14.181",
     "webpack": "^5.76.0"
   },
+  "engines": {
+    "node": ">=18"
+  },
   "overrides": {
+    "body-parser@1": "1.20.3",
+    "tar@6": "7.5.23",
     "webpack@^5.0.0": "$webpack",
     "handlebars": "4.7.10",
     "@types/react": "$@types/react",

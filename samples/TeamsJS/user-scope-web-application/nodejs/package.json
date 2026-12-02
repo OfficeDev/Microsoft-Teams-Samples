@@ -12,7 +12,8 @@
     "form-data@^2.0.0": "2.5.6",
     "axios": "$axios",
     "minimatch@<4": "3.1.5",
-    "minimatch@^5": "5.1.9"
+    "minimatch@^5": "5.1.9",
+    "lodash": "$lodash"
   },
   "author": "",
   "license": "ISC",
@@ -30,7 +31,7 @@
     "ejs": "^3.1.6",
     "esbuild": "^0.18.1",
     "express": "^4.17.1",
-    "lodash": "^4.17.21",
+    "lodash": "^4.18.1",
     "parallel-each": "^1.1.7",
     "pem": "^1.14.6",
     "q": "^1.5.1",
