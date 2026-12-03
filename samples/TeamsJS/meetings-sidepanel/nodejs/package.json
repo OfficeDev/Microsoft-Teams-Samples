@@ -39,6 +39,7 @@
         "url": "^0.11.0"
     },
     "overrides": {
+        "lodash": "^4.18.1",
         "body-parser": "$body-parser",
         "restify": {
             "find-my-way": "^8.2.2"

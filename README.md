@@ -32,6 +32,8 @@ Each sample contains a README that describes the scenario and platform features 
 
 Use npm 8.3.0 or newer for samples with `overrides` in `package.json`; these overrides pin patched transitive dependencies, including loader-utils, Immer, and constantinople. Run `npm ci` from the sample's npm project directory to use its checked-in lockfile. For legacy React samples with peer-dependency conflicts, use `npm ci --legacy-peer-deps` without removing the security overrides.
 
+TeamsJS samples using React Router 7 require Node.js 20 or newer and React 18 or newer. These samples retain their existing declarative routing; use the types bundled with React Router rather than installing the React Router 5 `@types/react-router-dom` package.
+
 ### Teams SDK
 
 [Teams SDK Samples](https://github.com/OfficeDev/Microsoft-Teams-Samples/tree/main/samples/TeamsSDK/)

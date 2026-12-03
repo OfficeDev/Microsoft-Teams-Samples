@@ -5,6 +5,7 @@
   "author": "Microsoft",
   "license": "MIT",
   "overrides": {
+    "source-map-js": "1.2.4",
     "body-parser": "^1.20.9",
     "@babel/traverse": "7.23.2",
     "shell-quote": "1.11.0",
@@ -26,7 +27,7 @@
     "axios": "^1.21.1",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "react-router-dom": "^6.4.3",
+    "react-router-dom": "^7.18.7",
     "react-scripts": "^5.0.1"
   },
   "scripts": {
@@ -54,5 +55,8 @@
   "devDependencies": {
     "ajv": "^8.17.1",
     "env-cmd": "^10.1.0"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }

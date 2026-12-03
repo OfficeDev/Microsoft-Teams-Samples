@@ -12,7 +12,7 @@
     "crypto": "^1.0.1",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "react-router-dom": "^6.4.3",
+    "react-router-dom": "^7.18.7",
     "react-scripts": "5.0.1"
   },
   "overrides": {
@@ -55,5 +55,8 @@
   "proxy": "http://localhost:5000",
   "devDependencies": {
     "web-vitals": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }
