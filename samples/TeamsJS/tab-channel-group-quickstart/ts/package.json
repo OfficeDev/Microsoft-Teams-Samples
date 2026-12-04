@@ -12,10 +12,9 @@
     "@testing-library/user-event": "^12.6.0",
     "@types/jest": "^26.0.19",
     "@types/node": "^12.19.9",
-    "@types/react-router-dom": "^5.3.3",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "react-router-dom": "^6.4.4",
+    "react-router-dom": "^7.18.7",
     "react-scripts": "5.0.1",
     "typescript": "^4.9.3"
   },
@@ -45,7 +44,7 @@
     ]
   },
   "devDependencies": {
-    "@types/react-dom": "^18.0.9",
+    "@types/react-dom": "^18.3.7",
     "env-cmd": "^10.1.0"
   },
   "overrides": {
@@ -59,5 +58,8 @@
     "lodash": "^4.18.1",
     "svgo": "^2.8.4",
     "@svgr/webpack": "6.5.1"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }

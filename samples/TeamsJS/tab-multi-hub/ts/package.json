@@ -3,6 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "overrides": {
+    "minimatch@<4": "3.1.5",
+    "minimatch@^5": "5.1.9",
+    "minimatch@^9": "9.0.9",
     "body-parser": "^1.20.9",
     "source-map-js": "1.2.4",
     "form-data@^3.0.0": "3.0.5",
@@ -21,12 +24,11 @@
     "@azure/msal-browser": "^2.11.0",
     "@microsoft/teams-js": "^2.35.0",
     "@types/node": "^12.19.9",
-    "@types/react": "^18.0.25",
-    "@types/react-dom": "^18.0.9",
-    "@types/react-router-dom": "^5.3.3",
+    "@types/react": "^18.3.31",
+    "@types/react-dom": "^18.3.7",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "react-router-dom": "^6.4.3",
+    "react-router-dom": "^7.18.7",
     "react-scripts": "5.0.1",
     "typescript": "^4.9.3",
     "validator": "^13.9.0",
@@ -60,5 +62,8 @@
   "proxy": "http://localhost:5000",
   "devDependencies": {
     "@types/validator": "^13.7.17"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }

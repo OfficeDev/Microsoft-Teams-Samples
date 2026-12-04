@@ -5,7 +5,7 @@
   "license": "Microsoft",
   "author": "Microsoft",
   "engines": {
-    "node": ">=18"
+    "node": ">=20"
   },
   "dependencies": {
     "@fluentui/react-card": "^9.0.26",
@@ -28,7 +28,7 @@
     "msteams-ui-components-react": "^0.8.4",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "react-router-dom": "^6.2.2",
+    "react-router-dom": "^7.18.7",
     "react-scripts": "5.0.1",
     "use-resize-observer": "^8.0.0",
     "uuid": "^8.3.2",
@@ -110,6 +110,6 @@
     "@svgr/webpack": "6.5.1"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=20"
   }
 }
