@@ -46,6 +46,7 @@
         "esbuild": "^0.18.1"
     },
     "overrides": {
+      "cross-spawn": "7.1.1",
         "@xmldom/xmldom": "0.8.15",
         "axios": "$axios",
         "lodash": "^4.18.1",

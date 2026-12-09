@@ -43,6 +43,7 @@
         "nodemon": "~2.0.4"
     },
     "overrides": {
+      "cross-spawn": "7.1.1",
         "lodash": "^4.18.1"
     }
 }

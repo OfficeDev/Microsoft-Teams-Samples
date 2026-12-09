@@ -6,6 +6,7 @@
   },
   "private": true,
   "overrides": {
+    "cross-spawn": "7.1.1",
     "underscore": "1.13.8",
     "node-forge": "^1.4.3",
     "svgo": "^2.8.4",

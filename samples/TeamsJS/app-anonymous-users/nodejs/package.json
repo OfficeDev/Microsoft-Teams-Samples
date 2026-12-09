@@ -39,6 +39,7 @@
     "esbuild": "^0.18.1"
   },
   "overrides": {
+    "cross-spawn": "7.1.1",
     "axios": "$axios"
   }
 }

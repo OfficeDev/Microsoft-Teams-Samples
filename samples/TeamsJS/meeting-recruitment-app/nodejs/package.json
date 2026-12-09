@@ -54,6 +54,7 @@
   },
   "proxy": "http://localhost:3978",
   "overrides": {
+    "cross-spawn": "7.1.1",
     "source-map-js": "1.2.4",
     "websocket-driver": "0.7.5",
     "shell-quote": "1.11.0",

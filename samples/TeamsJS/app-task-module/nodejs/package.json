@@ -1,5 +1,6 @@
 {
   "overrides": {
+    "cross-spawn": "6.0.8",
     "body-parser": "$body-parser",
     "shell-quote": "1.11.0",
     "jsprim@1.4.1": "1.4.2",

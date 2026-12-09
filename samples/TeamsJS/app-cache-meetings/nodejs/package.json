@@ -47,6 +47,7 @@
     "env-cmd": "^10.1.0"
   },
   "overrides": {
+    "cross-spawn": "7.1.1",
     "source-map-js": "1.2.4",
     "nth-check": "^2.0.1",
     "postcss": "^8.4.31",
