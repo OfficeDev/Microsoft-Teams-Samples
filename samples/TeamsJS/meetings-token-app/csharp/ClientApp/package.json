@@ -3,6 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "overrides": {
+    "cross-spawn@^6": "6.0.10",
+    "cross-spawn@^7": "7.1.2",
     "websocket-driver": "0.8.3",
     "axios@<1.0.0": "0.35.0",
     "@surma/rollup-plugin-off-main-thread": {
