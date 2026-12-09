@@ -36,6 +36,7 @@
     ]
   },
   "overrides": {
+    "websocket-driver": "0.8.3",
     "@surma/rollup-plugin-off-main-thread": {
       "ejs": "3.1.10"
     },

@@ -14,7 +14,7 @@
     "form-data@^4.0.0": "4.0.6",
     "shell-quote": "1.11.0",
     "fast-xml-parser@^4.0.0": "4.5.7",
-    "websocket-driver": "0.7.5",
+    "websocket-driver": "0.8.3",
     "axios": "$axios",
     "node-forge": "1.4.4",
     "nanoid@^3.0.0": "^3.3.18",

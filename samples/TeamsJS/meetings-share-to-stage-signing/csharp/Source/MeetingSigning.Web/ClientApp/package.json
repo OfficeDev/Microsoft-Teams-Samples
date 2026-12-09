@@ -109,7 +109,7 @@
     "decode-uri-component": "0.2.2",
     "fast-xml-parser@4": "4.5.4",
     "@babel/traverse": "7.23.2",
-    "websocket-driver": "0.7.5",
+    "websocket-driver": "0.8.3",
     "@fluidframework/test-runtime-utils": {
       "jsrsasign": "11.1.1"
     },

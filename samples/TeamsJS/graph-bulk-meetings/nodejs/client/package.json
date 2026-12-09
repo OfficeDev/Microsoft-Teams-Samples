@@ -46,6 +46,7 @@
     "webpack": "4.44.2"
   },
   "overrides": {
+    "websocket-driver": "0.8.3",
     "@surma/rollup-plugin-off-main-thread": {
       "ejs": "3.1.10"
     }

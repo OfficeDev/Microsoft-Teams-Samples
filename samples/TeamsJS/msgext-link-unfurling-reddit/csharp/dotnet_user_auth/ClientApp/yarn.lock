@@ -9757,16 +9757,16 @@ webpack-sources@^3.6.0:
     watchpack "^2.6.3"
     webpack-sources "^3.6.0"
 
-websocket-driver@^0.7.4, websocket-driver@>=0.5.1:
-  version "0.7.5"
-  resolved "https://ms-feed-25.pkgs.visualstudio.com/1es-public/_packaging/npm-public/npm/registry/websocket-driver/-/websocket-driver-0.7.5.tgz"
-  integrity sha1-Vp0idkqyHy3iCvDnS0EeiuWg+kY=
+websocket-driver@0.8.3, websocket-driver@^0.7.4, websocket-driver@>=0.5.1:
+  version "0.8.3"
+  resolved "https://registry.npmjs.org/websocket-driver/-/websocket-driver-0.8.3.tgz"
+  integrity sha512-p8+UX0d2H+gKfbaHOhr201sNQ/+vmkCULSGqRJp5pOxzOG8KKGnbuzqDuhoPqnKNC/vgM1c0COdMKSTjasDNpA==
   dependencies:
     http-parser-js ">=0.5.1"
     safe-buffer ">=5.1.0"
-    websocket-extensions ">=0.1.1"
+    websocket-extensions ">=0.2.0"
 
-websocket-extensions@>=0.1.1:
+websocket-extensions@>=0.2.0:
   version "0.2.0"
   resolved "https://ms-feed-25.pkgs.visualstudio.com/1es-public/_packaging/npm-public/npm/registry/websocket-extensions/-/websocket-extensions-0.2.0.tgz"
   integrity sha512-vQaTTgDDgwlrreIJAprknlnvEtZMMxfLqoxyQYnWO8dgcz2qIzQNysCpwOekz8kqLvzrZ0dcaL9hejZ+2AszCA==

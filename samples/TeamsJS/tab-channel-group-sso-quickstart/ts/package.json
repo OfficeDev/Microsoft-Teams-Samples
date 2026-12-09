@@ -3,26 +3,33 @@
   "version": "0.1.0",
   "private": true,
   "overrides": {
-    "shell-quote": "1.11.0"
+    "cross-spawn": "7.1.2",
+    "source-map-js": "1.2.4",
+    "websocket-driver": "0.8.3",
+    "shell-quote": "1.11.0",
+    "node-forge": "^1.4.3",
+    "underscore": "^1.13.8",
+    "svgo": "^2.8.4",
+    "@svgr/webpack": "6.5.1"
   },
   "dependencies": {
+    "@azure/msal-browser": "^2.11.0",
     "@fluentui/react-components": "^9.0.0-rc.10",
     "@microsoft/teams-js": "^2.35.0",
-    "@azure/msal-browser": "^2.11.0",
     "@testing-library/jest-dom": "^5.11.6",
     "@testing-library/react": "^11.2.2",
     "@testing-library/user-event": "^12.6.0",
-    "ajv": "^8.0.0",
     "@types/jest": "^26.0.19",
     "@types/node": "^12.19.9",
     "@types/react": "^18.3.31",
     "@types/react-dom": "^18.3.7",
+    "ajv": "^8.0.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-router-dom": "^7.18.7",
     "react-scripts": "5.0.1",
-    "typescript": "^4.9.3",
-    "scheduler": "^0.23.0"
+    "scheduler": "^0.23.0",
+    "typescript": "^4.9.3"
   },
   "browser": {
     "crypto": false
@@ -53,16 +60,6 @@
     ]
   },
   "proxy": "http://localhost:5000",
-  "overrides": {
-    "cross-spawn": "7.1.1",
-    "source-map-js": "1.2.4",
-    "websocket-driver": "0.7.5",
-    "shell-quote": "1.11.0",
-    "node-forge": "^1.4.3",
-    "underscore": "^1.13.8",
-    "svgo": "^2.8.4",
-    "@svgr/webpack": "6.5.1"
-  },
   "engines": {
     "node": ">=20"
   }

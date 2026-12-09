@@ -6,7 +6,8 @@
   },
   "private": true,
   "overrides": {
-    "cross-spawn": "7.1.1",
+    "cross-spawn": "7.1.2",
+    "websocket-driver": "0.8.3",
     "underscore": "1.13.8",
     "node-forge": "^1.4.3",
     "svgo": "^2.8.4",

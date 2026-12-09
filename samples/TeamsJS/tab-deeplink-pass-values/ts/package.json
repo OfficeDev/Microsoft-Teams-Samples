@@ -14,7 +14,7 @@
     "form-data@^4.0.0": "4.0.6",
     "axios": "$axios",
     "decode-uri-component": "0.5.1",
-    "websocket-driver": "0.7.5",
+    "websocket-driver": "0.8.3",
     "immutable@<4": "3.8.4",
     "immutable@^4": "4.3.9",
     "ws@^7": "7.5.14",
