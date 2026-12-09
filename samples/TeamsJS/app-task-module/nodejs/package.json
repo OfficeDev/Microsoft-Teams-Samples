@@ -73,7 +73,7 @@
     "gulp": "^4.0.2",
     "gulp-develop-server": "^0.5.2",
     "gulp-json-transform": "^0.4.5",
-    "gulp-mocha": "^5.0.0",
+    "gulp-mocha": "^10.0.1",
     "gulp-sourcemaps": "^2.6.4",
     "gulp-spawn-mocha": "^5.0.1",
     "gulp-tslint": "^8.1.3",
