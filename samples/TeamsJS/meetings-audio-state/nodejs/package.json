@@ -45,7 +45,7 @@
     "underscore": "1.13.8",
     "body-parser": "^1.20.9",
     "tar": "7.5.23",
-    "websocket-driver": "0.7.5",
+    "websocket-driver": "0.8.3",
     "@babel/traverse": "^7.29.0",
     "shell-quote": "1.11.0",
     "loader-utils@^1.0.0": "1.4.2",

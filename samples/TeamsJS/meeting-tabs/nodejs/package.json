@@ -13,7 +13,7 @@
     "@surma/rollup-plugin-off-main-thread": {
       "ejs": "3.1.10"
     },
-    "websocket-driver": "0.7.5",
+    "websocket-driver": "0.8.3",
     "rollup": "2.80.0",
     "node-forge": "1.4.4",
     "nanoid@^3.0.0": "^3.3.18",
