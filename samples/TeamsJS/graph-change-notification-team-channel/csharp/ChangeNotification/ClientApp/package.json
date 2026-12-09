@@ -45,6 +45,7 @@
       "ejs": "3.1.10"
     },
     "react-dev-utils": {
+      "cross-spawn": "7.1.2",
       "immer": "9.0.21",
       "shell-quote": "1.12.0"
     },
