@@ -15,7 +15,10 @@ var express = require('express'),
   XMLHttpRequest = require("xmlhttprequest").XMLHttpRequest
 
 // Database to store information about the WebhookUrls
-mongoose.connect('mongodb://goelashish7:goelashish7@ds062059.mlab.com:62059/gitauth');
+mongoose.connect(process.env.MONGODB_URI).catch(function (error) {
+  console.error("MongoDB connection failed:", error);
+  process.exit(1);
+});
 var serviceUrl = gitConfig.get('github.serviceUrl');
 
 passport.serializeUser(function (user, done) {
@@ -96,12 +99,14 @@ app.get('/gitconfig', function (req, res) {
   renderView(req, res, 'config.jade', { user: req.user });
 });
 
-app.post('/config', function (req, res) {
+app.post('/config', function (req, res, next) {
   var repo_name = req.body.selectpicker;
   var webhook_url = req.session.webhook_url;
   var group_name = req.session.group_name;
 
   findOrCreateConfig(group_name, webhook_url, repo_name, function (error, configFound) {
+    if (error)
+      return next(error);
     //register the webhook to the service(for e.g. github here) to get notification when any event happens
     registerWebhook(configFound, req.user);
   });
@@ -134,11 +139,13 @@ app.post('/closerequest', (req, res) => {
 });
 
 // This is the endpoint registered at the github which sends notification if any changes happen in the repo(i.e. pull requests open/merge/close)
-app.post('/notify', (req, res) => {
+app.post('/notify', (req, res, next) => {
   var guid = req.query.id;
   var payload = req.body;
   if (payload.pull_request) {
     getGitConfiguration(guid, function (error, configFound) {
+      if (error)
+        return next(error);
       if (configFound) {
         sendConnectorCard(configFound, payload);
         res.sendStatus(200);
@@ -169,33 +176,27 @@ function renderView(req, res, view, locals) {
 function findOrCreateConfig(group_name, webhook_url, repo_name, done) {
   var uuidGit = uuid.v1();
 
-  Config.findOne({ 'guid': uuidGit }, function (err, config) {
-    if (err)
-      return done(err);
+  Config.findOne({ 'guid': uuidGit }).then(async function (config) {
     if (config)
-      return done(null, config);
+      return config;
     else {
       var config = new Config();
       config.guid = uuidGit;
       config.groupName = group_name;
       config.webhookUrl = webhook_url;
       config.repoName = repo_name;
-      config.save(function (err) {
-        if (err)
-          return done(err);
-      });
-      return done(null, config);
+      await config.save();
+      return config;
     }
-  });
+  }).then(function (config) {
+    done(null, config);
+  }, done);
 }
 
 function getGitConfiguration(guid, done) {
-  Config.findOne({ 'guid': guid }, function (err, config) {
-    if (config)
-      return done(null, config);
-    else
-      return done(err);
-  });
+  Config.findOne({ 'guid': guid }).then(function (config) {
+    done(null, config);
+  }, done);
 }
 
 function registerWebhook(configuration, user) {
@@ -225,13 +226,9 @@ function registerWebhook(configuration, user) {
 }
 
 function getConfig(group_name, done) {
-  Config.findOne({ 'groupName': group_name }, function (err, config) {
-    if (err) {
-      done(err);
-    }
-    else
-      done(null, config);
-  });
+  Config.findOne({ 'groupName': group_name }).then(function (config) {
+    done(null, config);
+  }, done);
 }
 
 var port = process.env.port || 3000;
