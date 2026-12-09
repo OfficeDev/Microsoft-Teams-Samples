@@ -39,6 +39,7 @@
         "url": "^0.11.0"
     },
     "overrides": {
+      "cross-spawn": "7.1.1",
         "lodash": "^4.18.1",
         "body-parser": "$body-parser",
         "restify": {

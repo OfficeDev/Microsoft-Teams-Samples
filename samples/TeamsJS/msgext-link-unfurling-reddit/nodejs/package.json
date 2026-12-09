@@ -30,6 +30,7 @@
         "nodemon": "^3.1.14"
     },
     "overrides": {
+        "cross-spawn": "7.1.2",
         "find-my-way": "^9.7.0",
         "minimatch": "^11.0.1",
         "send": "^0.19.2",

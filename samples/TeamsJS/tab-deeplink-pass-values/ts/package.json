@@ -6,6 +6,7 @@
     "start": "node dist/server.js"
   },
   "overrides": {
+    "cross-spawn": "7.1.1",
     "source-map-js": "1.2.4",
     "body-parser": "^1.20.9",
     "@xmldom/xmldom": "0.8.15",

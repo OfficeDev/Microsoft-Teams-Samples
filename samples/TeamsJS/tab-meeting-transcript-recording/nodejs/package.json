@@ -6,6 +6,7 @@
   },
   "private": true,
   "overrides": {
+    "cross-spawn": "7.1.2",
     "minimatch@<4": "3.1.5",
     "minimatch@^5": "5.1.9",
     "minimatch@^9": "9.0.9",
