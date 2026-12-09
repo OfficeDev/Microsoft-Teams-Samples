@@ -37,6 +37,7 @@
     ]
   },
   "overrides": {
+    "websocket-driver": "0.8.3",
     "shell-quote": "1.11.0"
   }
 }

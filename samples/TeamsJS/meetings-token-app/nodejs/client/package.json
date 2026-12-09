@@ -3,6 +3,7 @@
   "version": "0.3.1",
   "private": true,
   "overrides": {
+    "websocket-driver": "0.8.3",
     "axios@<1.0.0": "0.35.0",
     "form-data@^3.0.0": "3.0.5",
     "form-data@^4.0.0": "4.0.6",

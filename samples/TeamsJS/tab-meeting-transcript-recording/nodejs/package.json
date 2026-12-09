@@ -14,7 +14,7 @@
     "source-map-js": "1.2.4",
     "form-data@^3.0.0": "3.0.5",
     "shell-quote": "1.11.0",
-    "websocket-driver": "0.7.5",
+    "websocket-driver": "0.8.3",
     "node-forge": "1.4.4",
     "socket.io-parser@^4": "4.2.6",
     "nanoid@^3.0.0": "^3.3.18",

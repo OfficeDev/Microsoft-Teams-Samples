@@ -64,7 +64,7 @@
     "flatted": "^3.4.2",
     "on-headers": "^1.1.0",
     "launch-editor": "^2.14.1",
-    "websocket-driver": "0.7.5",
+    "websocket-driver": "0.8.3",
     "nanoid@^3.0.0": "^3.3.18",
     "svgo": "^2.8.4",
     "@svgr/webpack": "6.5.1"

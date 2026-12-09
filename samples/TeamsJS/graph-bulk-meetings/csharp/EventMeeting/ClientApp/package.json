@@ -40,6 +40,7 @@
     ]
   },
   "overrides": {
+    "websocket-driver": "0.8.3",
     "body-parser@1": "1.20.3",
     "react-dev-utils": {
       "immer": "9.0.21",
