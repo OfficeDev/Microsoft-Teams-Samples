@@ -18,7 +18,7 @@ This sample bot showcases proactive messaging capabilities in Microsoft Teams by
       * Select Microsoft Graph -\> Delegated permissions.
       * `User.Read` (enabled by default)
       * Click on Add permissions. Please make sure to grant the admin consent for the required permissions.
-- [NodeJS](https://nodejs.org/en/)
+- [NodeJS](https://nodejs.org/en/) 18 or later (required by the patched archive tooling)
 - An M365 account. If you do not have M365 account, apply one from [M365 developer program](https://developer.microsoft.com/en-us/microsoft-365/dev-program)
 - [Microsoft 365 Agents Toolkit Visual Studio Code Extension](https://aka.ms/teams-toolkit) version after 1.55 or [Microsoft 365 Agents Toolkit CLI](https://aka.ms/teams-toolkit-cli)
 
