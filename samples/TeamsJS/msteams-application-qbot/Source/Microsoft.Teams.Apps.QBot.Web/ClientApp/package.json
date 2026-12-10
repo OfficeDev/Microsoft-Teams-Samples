@@ -1,6 +1,7 @@
 {
   "overrides": {
     "react-dev-utils": {
+      "cross-spawn": "7.1.2",
       "shell-quote": "1.12.0"
     },
     "loader-utils@1": "1.4.2",

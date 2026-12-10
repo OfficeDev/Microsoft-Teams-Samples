@@ -14,7 +14,11 @@
         "esbuild": "^0.27.5"
     },
     "license": "MIT",
+    "engines": {
+        "node": ">=18"
+    },
     "overrides": {
+        "tar": "^7.5.23",
         "handlebars": "4.7.10",
         "form-data@2": "^2.5.4",
         "axios@0": "0.32.0"
