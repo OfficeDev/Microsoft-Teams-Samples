@@ -1,7 +1,7 @@
 Flask==2.3.3
 pyOpenSSL==26.4.0
 Werkzeug==2.3.7
-cryptography==49.0.0
+cryptography==50.0.0
 cffi==2.0.0
 pycparser==2.21
 six==1.16.0

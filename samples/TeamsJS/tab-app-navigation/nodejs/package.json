@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "overrides": {
+    "@babel/plugin-transform-modules-systemjs": "7.29.4",
     "cross-spawn": "7.1.2",
     "source-map-js": "1.2.4",
     "websocket-driver": "0.8.3",
