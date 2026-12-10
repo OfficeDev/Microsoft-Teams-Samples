@@ -38,6 +38,7 @@
     "esbuild": "^0.18.1"
   },
   "overrides": {
+    "qs": "^6.17.2",
     "minimist": "1.2.8",
     "form-data@4": "^4.0.4",
     "axios@0": "$axios"

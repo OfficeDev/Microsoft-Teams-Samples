@@ -21,6 +21,7 @@
     "typescript": "^4.9.5"
   },
   "overrides": {
+    "cross-spawn": "^7.1.2",
     "websocket-driver": "0.8.3",
     "nth-check": "^2.1.1",
     "postcss": "^8.5.33",
@@ -50,6 +51,7 @@
     ]
   },
   "resolutions": {
+    "cross-spawn": "^7.1.2",
     "websocket-driver": "0.8.3"
   }
 }

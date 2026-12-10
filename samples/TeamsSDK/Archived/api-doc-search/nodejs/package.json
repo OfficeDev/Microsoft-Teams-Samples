@@ -18,6 +18,7 @@
     "applicationinsights": "^3.1.0"
   },
   "overrides": {
+    "qs": "^6.17.2",
     "protobufjs@7": "7.5.5"
   }
 }

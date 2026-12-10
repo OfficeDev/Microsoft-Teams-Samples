@@ -19,7 +19,7 @@
 		<None Remove="ClientApp\build\**" />
 	</ItemGroup>
 	<ItemGroup>
-		<PackageReference Include="Azure.Identity" Version="1.8.0" />
+		<PackageReference Include="Azure.Identity" Version="1.11.4" />
 		<PackageReference Include="Microsoft.AspNetCore.SpaServices" Version="3.1.31" />
 		<PackageReference Include="Microsoft.AspNetCore.SpaServices.Extensions" Version="6.0.11" />
 		<PackageReference Include="Microsoft.Graph.Beta" Version="4.52.0-preview" />
