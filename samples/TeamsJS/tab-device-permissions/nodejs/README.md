@@ -36,7 +36,7 @@ Currently only capture image is supported in Teams Desktop client.
 ![Tab Device PermissionsGif Mobile](Images/TabDevicePermissionsGifMobile.gif)
 
 ## Prerequisites
- To test locally, [NodeJS](https://nodejs.org/en/download/) must be installed on your development machine (version 16.14.2  or higher).
+ To test locally, [NodeJS](https://nodejs.org/en/download/) must be installed on your development machine (version 20 or higher, required by the patched serialization build dependency).
 
     ```bash
     # determine node version

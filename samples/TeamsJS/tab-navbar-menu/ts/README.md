@@ -27,7 +27,7 @@ form-data 3.x security overrides as well. Use npm 8.3 or later and
 version 3 lockfile with
 `npm install --package-lock-only --lockfile-version=3 --ignore-scripts --legacy-peer-deps`.
 Keep websocket-driver at 0.7.5 and tar at 7.5.23 or later in their respective
-compatible release lines. The patched tar dependency requires Node.js 18 or later.
+compatible release lines. The patched serialization dependency requires Node.js 20 or later.
 
 Preserve the scoped `workbox-build` override to Rollup 2.80.0 for patched
 service-worker generation. Keep `@svgr/webpack` on 6.5.1 and SVGO on patched
@@ -48,7 +48,7 @@ This Microsoft Teams sample application showcases the implementation of a navbar
  ## Prerequisites
 
 - Microsoft Teams is installed and you have an account (not a guest account)
--  [NodeJS](https://nodejs.org/en/) 18 or later
+-  [NodeJS](https://nodejs.org/en/) 20 or later
 -  [dev tunnel](https://learn.microsoft.com/en-us/azure/developer/dev-tunnels/get-started?tabs=windows) or [ngrok](https://ngrok.com/download) latest version or equivalent tunneling solution
 -  [Microsoft 365 Agents Toolkit for VS Code](https://marketplace.visualstudio.com/items?itemName=TeamsDevApp.ms-teams-vscode-extension) or [TeamsFx CLI](https://learn.microsoft.com/microsoftteams/platform/toolkit/teamsfx-cli?pivots=version-one)
 

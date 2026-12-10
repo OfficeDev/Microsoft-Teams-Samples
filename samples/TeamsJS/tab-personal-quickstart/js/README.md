@@ -26,7 +26,7 @@ This sample application provides a comprehensive guide for developing a personal
 ![Tab Personal QuickstartGif](Images/TabPersonalQuickstartGif.gif)
 
 ## Prerequisites
--  [NodeJS](https://nodejs.org/en/)
+-  [NodeJS](https://nodejs.org/en/) 20 or later, required by the patched serialization build dependency
 
 -  [M365 developer account](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/build-and-test/prepare-your-o365-tenant) or access to a Teams account with the appropriate permissions to install an app.
 - [dev tunnel](https://learn.microsoft.com/en-us/azure/developer/dev-tunnels/get-started?tabs=windows) or [Ngrok](https://ngrok.com/download) (For local environment testing) latest version (any other tunneling software can also be used)
