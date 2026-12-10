@@ -11,9 +11,6 @@
   "author": "",
   "license": "ISC",
   "description": "",
-  "overrides": {
-    "form-data@^2.0.0": "2.5.6"
-  },
   "dependencies": {
     "@microsoft/microsoft-graph-client": "^3.0.4",
     "@microsoft/teams-js": "^2.34.0",
@@ -28,6 +25,9 @@
     "esbuild": "^0.18.1"
   },
   "overrides": {
-    "axios": "$axios"
+    "form-data@^2.0.0": "2.5.6",
+    "axios": "$axios",
+    "minimatch@<4": "3.1.5",
+    "minimatch@^5": "5.1.9"
   }
 }

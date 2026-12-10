@@ -39,6 +39,14 @@ bundled vulnerable minimist copies. Preserve lockfile version 2 when updating:
 `npm update handlebars minimist fsevents --package-lock-only --lockfile-version=2 --ignore-scripts`.
 Install the dependency tree using `npm ci`.
 
+The TypeScript task initializes source maps with `vinyl-sourcemap` and writes
+them using Gulp's built-in support instead of the obsolete `gulp-sourcemaps` CSS
+parser. Updated Micromatch and Chokidar dependencies remove the legacy Snapdragon
+parser while preserving the existing watch API. Together these changes remove
+the vulnerable `decode-uri-component` dependency without forcing an ESM-only
+decoder into a CommonJS consumer. Run `npm test` to check source-map output and
+watch exclusions.
+
 A task module allows you to create modal popup experiences in your Teams application. Inside the popup, you can run your own custom HTML/JavaScript code, show an `<iframe>`-based widget such as a YouTube or Microsoft Stream video, or display an [Adaptive card](https://docs.microsoft.com/en-us/adaptive-cards/).
 
 Task modules build on the foundation of Microsoft Teams tabs: a task module is essentially a tab in a popup window. It uses the same SDK, so if you've built a tab you are already 90% of the way to being able to create a task module.
