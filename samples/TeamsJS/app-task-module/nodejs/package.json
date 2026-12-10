@@ -16,6 +16,8 @@
       "minimist": "0.2.4"
     },
     "decode-uri-component": "0.2.2",
+    "minimatch@<4": "3.1.5",
+    "minimatch@^5": "5.1.9",
     "qs": "6.17.1",
     "lodash.template": "4.18.1",
     "lodash": "4.18.1"

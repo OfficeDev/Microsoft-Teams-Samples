@@ -12,9 +12,6 @@
   "author": "",
   "license": "ISC",
   "description": "",
-  "overrides": {
-    "form-data@^2.0.0": "2.5.6"
-  },
   "dependencies": {
     "@azure/identity": "^2.1.0",
     "@azure/msal-node": "^1.4.0",
@@ -34,6 +31,9 @@
     "esbuild": "^0.18.1"
   },
   "overrides": {
-    "axios": "$axios"
+    "form-data@^2.0.0": "2.5.6",
+    "axios": "$axios",
+    "minimatch@<4": "3.1.5",
+    "minimatch@^5": "5.1.9"
   }
 }
