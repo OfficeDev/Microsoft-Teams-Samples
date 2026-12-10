@@ -30,12 +30,12 @@
     }
   },
   "devDependencies": {},
-  "engines": {
-    "node": ">=20.19.0"
-  },
   "scripts": {
     "test": "node --test",
     "build": "node build.js"
+  },
+  "engines": {
+    "node": ">=20.19.0"
   },
   "author": "",
   "license": "ISC",

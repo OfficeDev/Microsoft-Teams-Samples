@@ -33,8 +33,8 @@ This sample illustrates how to develop a GitHub connector for Microsoft Teams us
 
 ### Configuration 
  - Default configuration is in `config\default.json`
- - This sample uses Mongoose 9 with the patched MongoDB driver and requires Node.js 20.19.0 or later and MongoDB 4.2 or later.
- - Set the `MONGODB_URI` environment variable to your own MongoDB connection string before starting the server. Database queries and saves use Mongoose's promise APIs.
+ - This sample uses Mongoose 9 with the patched MongoDB 7 driver and requires Node.js 20.19.0 or later and MongoDB 4.2 or later.
+ - Set the `MONGODB_URI` environment variable to your own MongoDB connection string before starting the server. The server starts listening only after the database connection succeeds. Database queries and saves use Mongoose's promise-based APIs.
  
 ### How to Run
  - install all the dependencies through npm install.

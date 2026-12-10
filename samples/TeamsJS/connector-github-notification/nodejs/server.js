@@ -14,11 +14,6 @@ var express = require('express'),
   gitConfig = require('config'),
   XMLHttpRequest = require("xmlhttprequest").XMLHttpRequest
 
-// Database to store information about the WebhookUrls
-mongoose.connect(process.env.MONGODB_URI).catch(function (error) {
-  console.error("MongoDB connection failed:", error);
-  process.exit(1);
-});
 var serviceUrl = gitConfig.get('github.serviceUrl');
 
 passport.serializeUser(function (user, done) {
@@ -109,12 +104,12 @@ app.post('/config', function (req, res, next) {
       return next(error);
     //register the webhook to the service(for e.g. github here) to get notification when any event happens
     registerWebhook(configFound, req.user);
-  });
 
-  // Generate connector welcome message and post it to the team
-  var message = utils.createWelcomeMessage(repo_name);
-  rest.postJson(webhook_url, message).on('complete', function (data, response) {
-    renderView(req, res, 'close.jade');
+    // Generate connector welcome message and post it to the team
+    var message = utils.createWelcomeMessage(repo_name);
+    rest.postJson(webhook_url, message).on('complete', function (data, response) {
+      renderView(req, res, 'close.jade');
+    });
   });
 
 });
@@ -149,8 +144,12 @@ app.post('/notify', (req, res, next) => {
       if (configFound) {
         sendConnectorCard(configFound, payload);
         res.sendStatus(200);
+      } else {
+        res.sendStatus(404);
       }
     });
+  } else {
+    res.sendStatus(200);
   }
 });
 
@@ -176,7 +175,7 @@ function renderView(req, res, view, locals) {
 function findOrCreateConfig(group_name, webhook_url, repo_name, done) {
   var uuidGit = uuid.v1();
 
-  Config.findOne({ 'guid': uuidGit }).then(async function (config) {
+  Config.findOne({ 'guid': uuidGit }).exec().then(function (config) {
     if (config)
       return config;
     else {
@@ -185,8 +184,7 @@ function findOrCreateConfig(group_name, webhook_url, repo_name, done) {
       config.groupName = group_name;
       config.webhookUrl = webhook_url;
       config.repoName = repo_name;
-      await config.save();
-      return config;
+      return config.save();
     }
   }).then(function (config) {
     done(null, config);
@@ -194,7 +192,7 @@ function findOrCreateConfig(group_name, webhook_url, repo_name, done) {
 }
 
 function getGitConfiguration(guid, done) {
-  Config.findOne({ 'guid': guid }).then(function (config) {
+  Config.findOne({ 'guid': guid }).exec().then(function (config) {
     done(null, config);
   }, done);
 }
@@ -226,12 +224,20 @@ function registerWebhook(configuration, user) {
 }
 
 function getConfig(group_name, done) {
-  Config.findOne({ 'groupName': group_name }).then(function (config) {
+  Config.findOne({ 'groupName': group_name }).exec().then(function (config) {
     done(null, config);
   }, done);
 }
 
 var port = process.env.port || 3000;
-app.listen(port, function () {
-  console.log('Listening on http://localhost:' + port);
+if (!process.env.MONGODB_URI) {
+  throw new Error('Set MONGODB_URI to your MongoDB connection string.');
+}
+mongoose.connect(process.env.MONGODB_URI).then(function () {
+  app.listen(port, function () {
+    console.log('Listening on http://localhost:' + port);
+  });
+}).catch(function (error) {
+  console.error('Unable to connect to MongoDB:', error);
+  process.exitCode = 1;
 });

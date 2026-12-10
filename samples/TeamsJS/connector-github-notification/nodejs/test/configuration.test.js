@@ -52,7 +52,7 @@ test('existing configurations are returned through promise-based queries', async
   const context = loadServer({
     findOne(...args) {
       assert.equal(args.length, 1);
-      return Promise.resolve(config);
+      return { exec: () => Promise.resolve(config) };
     }
   });
   assert.equal(await invoke(context, 'findOrCreateConfig', 'group', 'url', 'repo'), config);
@@ -63,8 +63,8 @@ test('existing configurations are returned through promise-based queries', async
 test('new configurations are saved before returning to the caller', async () => {
   let saved = false;
   class Config {
-    static findOne() { return Promise.resolve(null); }
-    async save() { await Promise.resolve(); saved = true; }
+    static findOne() { return { exec: () => Promise.resolve(null) }; }
+    async save() { await Promise.resolve(); saved = true; return this; }
   }
   const context = loadServer(Config);
   const config = await invoke(context, 'findOrCreateConfig', 'group', 'url', 'repo');
@@ -77,13 +77,13 @@ test('new configurations are saved before returning to the caller', async () => 
 
 test('query and save failures reach the callback', async () => {
   const failure = new Error('Database operation failed');
-  const context = loadServer({ findOne: () => Promise.reject(failure) });
+  const context = loadServer({ findOne: () => ({ exec: () => Promise.reject(failure) }) });
   await assert.rejects(invoke(context, 'findOrCreateConfig', 'group', 'url', 'repo'), failure);
   await assert.rejects(invoke(context, 'getGitConfiguration', 'id'), failure);
   await assert.rejects(invoke(context, 'getConfig', 'group'), failure);
 
   class Config {
-    static findOne() { return Promise.resolve(null); }
+    static findOne() { return { exec: () => Promise.resolve(null) }; }
     save() { return Promise.reject(failure); }
   }
   await assert.rejects(
