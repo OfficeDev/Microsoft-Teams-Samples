@@ -1,5 +1,7 @@
 {
   "overrides": {
+    "jsonwebtoken": "9.0.3",
+    "serialize-javascript": "7.1.3",
     "cross-spawn": "7.1.2",
     "body-parser": "$body-parser",
     "shell-quote": "1.11.0",
@@ -32,7 +34,7 @@
     "start": "cd ./build/src && node app.js",
     "build": "gulp build",
     "debug": "cd ./build/src && node --debug app.js",
-    "test": "node --test test/build-tools.test.js"
+    "test": "node --test test/*.test.js"
   },
   "repository": {
     "type": "git",

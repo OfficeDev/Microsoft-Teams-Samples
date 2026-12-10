@@ -44,7 +44,7 @@ Use `npm ci --legacy-peer-deps` for this sample's existing React peer graph.
 ## Prerequisites
 
 - <a href="https://git-scm.com/" target="_blank">Install Git</a>
-- [Node.js and npm](https://nodejs.org). Run the command `node --version` to verify that Node.js is installed.
+- [Node.js 20 or later and npm](https://nodejs.org), required by the patched serialization build dependency. Run the command `node --version` to verify that Node.js is installed.
 - Set up a [Microsoft 365 developer account](https://docs.microsoft.com/microsoftteams/platform/build-your-first-app/build-first-app-overview#set-up-your-development-account), which allows app uploading in Teams.
 - [Microsoft 365 Agents Toolkit for VS Code](https://marketplace.visualstudio.com/items?itemName=TeamsDevApp.ms-teams-vscode-extension) or [TeamsFx CLI](https://learn.microsoft.com/microsoftteams/platform/toolkit/teamsfx-cli?pivots=version-one)
 

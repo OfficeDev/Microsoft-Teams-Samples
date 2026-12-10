@@ -36,7 +36,7 @@ Explore this Microsoft Teams sample app that demonstrates how to utilize dynamic
 
 ## Prerequisites
 - Microsoft Teams is installed and you have an account (not a guest account)
-- To test locally, [NodeJS](https://nodejs.org/en/download/) must be installed on your development machine (version 16.14.2  or higher)
+- To test locally, [NodeJS](https://nodejs.org/en/download/) must be installed on your development machine (version 20 or higher, required by the patched serialization build dependency)
 - [dev tunnel](https://learn.microsoft.com/en-us/azure/developer/dev-tunnels/get-started?tabs=windows) or [ngrok](https://ngrok.com/) latest version or equivalent tunneling solution
 
 ## Setup
