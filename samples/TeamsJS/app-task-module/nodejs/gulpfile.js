@@ -29,7 +29,8 @@ var tslint = require('gulp-tslint');
 var del = require('del');
 var server = require('gulp-develop-server');
 var mocha = require('gulp-spawn-mocha');
-var sourcemaps = require('gulp-sourcemaps');
+var sourcemap = require('vinyl-sourcemap');
+var Transform = require('stream').Transform;
 var zip = require('gulp-zip');
 var browserify = require('browserify');
 var tsify = require("tsify");
@@ -57,14 +58,13 @@ var msTeamsLib = './node_modules/@microsoft/teams-js/dist/MicrosoftTeams.min.js'
 /**
  * Clean build output.
  */
-gulp.task('clean', (done) => {
-    del([
+gulp.task('clean', () => {
+    return del([
         'build/**/*',
         // Azure doesn't like it when we delete build/src
         '!build/src'
         // 'manifest/**/*'
     ]);
-    done();
 });
 
 /**
@@ -88,20 +88,21 @@ gulp.task('ts:lint', (done) => {
 /**
  * Compile TypeScript and include references to library.
  */
-gulp.task('ts', gulp.series("clean", (done) => {
+gulp.task('ts', gulp.series("clean", () => {
     var tsProject = ts.createProject('./tsconfig.json', {
         // Point to the specific typescript package we pull in, not a machine-installed one
         typescript: require('typescript'),
     });
     
-    tsProject
+    return tsProject
         .src()
-        .pipe(sourcemaps.init())
+        .pipe(new Transform({
+            objectMode: true,
+            transform: (file, encoding, callback) => sourcemap.add(file, callback)
+        }))
         .pipe(tsProject())
         .js
-        .pipe(sourcemaps.write('.', { sourceRoot: function(file) { return file.cwd + '/build'; }}))
-        .pipe(gulp.dest('build/src'));
-    done();
+        .pipe(gulp.dest('build/src', { sourcemaps: '.' }));
 }));
 
 /**
