@@ -38,6 +38,11 @@
   "proxy": "http://localhost:3000",
   "overrides": {
     "node-forge": "1.4.5",
+    "path-to-regexp@<0.2.0": "0.1.13",
+    "fast-loops": "1.1.4",
+    "ws@^6": "6.2.8",
+    "ws@^7": "7.5.14",
+    "flatted": "3.4.2",
     "websocket-driver": "0.8.3",
     "body-parser@1": "1.20.3",
     "@babel/traverse": "^7.23.2",

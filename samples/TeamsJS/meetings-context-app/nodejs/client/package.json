@@ -56,6 +56,8 @@
   "proxy": "http://localhost:3000",
   "overrides": {
     "node-forge": "1.4.5",
+    "rollup": "2.80.0",
+    "flatted": "3.4.2",
     "form-data@^3.0.0": "3.0.5",
     "shell-quote": "1.11.0",
     "websocket-driver": "0.8.3"
