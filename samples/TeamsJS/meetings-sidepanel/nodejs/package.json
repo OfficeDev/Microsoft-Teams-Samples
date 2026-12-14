@@ -39,6 +39,8 @@
         "url": "^0.11.0"
     },
     "overrides": {
+        "ws@^8": "8.23.0",
+        "path-to-regexp@<0.2.0": "0.1.13",
       "cross-spawn": "7.1.1",
         "lodash": "^4.18.1",
         "body-parser": "$body-parser",

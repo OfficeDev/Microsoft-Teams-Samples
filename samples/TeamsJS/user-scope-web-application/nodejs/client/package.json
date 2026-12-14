@@ -48,6 +48,7 @@
     "ajv": "^7.2.4"
   },
   "overrides": {
+    "rollup": "2.80.0",
     "flatted": "3.4.2",
     "cross-spawn": "7.1.2",
     "form-data@^3.0.0": "3.0.5",
