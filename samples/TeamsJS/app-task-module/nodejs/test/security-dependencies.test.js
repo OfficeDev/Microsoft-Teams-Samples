@@ -4,6 +4,21 @@ const { test } = require('node:test');
 const vm = require('node:vm');
 const jwt = require('jsonwebtoken');
 const serialize = require('serialize-javascript');
+const async = require('async');
+
+test('async mapValues does not turn an own __proto__ key into a prototype', async () => {
+    const input = JSON.parse('{"__proto__":{"polluted":true},"team":"engineering"}');
+    const result = await new Promise((resolve, reject) => {
+        async.mapValues(input, (value, key, callback) => callback(null, value), (error, values) => {
+            if (error) reject(error);
+            else resolve(values);
+        });
+    });
+
+    assert.equal(Object.getPrototypeOf(result), Object.prototype);
+    assert.equal(result.polluted, undefined);
+    assert.equal(result.team, 'engineering');
+});
 
 test('JWT verification accepts RSA keys but rejects DSA keys for RS256', () => {
     const rsa = generateKeyPairSync('rsa', { modulusLength: 2048 });

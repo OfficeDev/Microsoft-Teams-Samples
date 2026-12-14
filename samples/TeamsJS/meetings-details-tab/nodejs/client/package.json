@@ -43,6 +43,7 @@
     ]
   },
   "overrides": {
+    "flatted": "3.4.2",
     "form-data@^3.0.0": "3.0.5",
     "@surma/rollup-plugin-off-main-thread": {
       "ejs": "3.1.10"
