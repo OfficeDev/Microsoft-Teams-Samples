@@ -56,6 +56,9 @@
   "proxy": "http://localhost:3000",
   "overrides": {
     "node-forge": "1.4.5",
+    "minimatch@3": "3.1.5",
+    "minimatch@5": "5.1.9",
+    "minimatch@9": "9.0.9",
     "rollup": "2.80.0",
     "flatted": "3.4.2",
     "form-data@^3.0.0": "3.0.5",

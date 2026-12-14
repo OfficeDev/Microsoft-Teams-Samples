@@ -44,6 +44,7 @@
   },
   "overrides": {
     "node-forge": "1.4.5",
+    "minimatch@3": "3.1.5",
     "rollup": "2.80.0",
     "flatted": "3.4.2",
     "form-data@^3.0.0": "3.0.5",
