@@ -39,6 +39,7 @@
   },
   "proxy": "http://localhost:3000",
   "overrides": {
+    "node-forge": "1.4.5",
     "minimatch@3": "3.1.5",
     "flatted": "3.4.2",
     "websocket-driver": "0.8.3",
