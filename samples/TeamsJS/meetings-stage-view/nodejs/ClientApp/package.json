@@ -64,6 +64,7 @@
     "minimatch@3": "3.1.5",
     "minimatch@5": "5.1.9",
     "minimatch@9": "9.0.9",
+    "rollup": "2.80.0",
     "flatted": "3.4.2",
     "cross-spawn": "7.1.2",
     "axios@1": "1.16.0",
