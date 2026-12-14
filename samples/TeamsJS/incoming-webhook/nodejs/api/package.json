@@ -15,6 +15,9 @@
   "keywords": [],
   "author": "Microsoft",
   "license": "MIT",
+  "overrides": {
+    "flatted": "3.4.2"
+  },
   "dependencies": {
     "axios": "^0.35.0",
     "body-parser": "^1.20.9",
