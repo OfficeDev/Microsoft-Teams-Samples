@@ -28,6 +28,9 @@
     "socket.io": "^4.4.1",
     "uuid": "^8.3.2"
   },
+  "overrides": {
+    "flatted": "3.4.2"
+  },
   "devDependencies": {
     "eslint": "^7.0.0",
     "eslint-config-standard": "^14.1.1",
