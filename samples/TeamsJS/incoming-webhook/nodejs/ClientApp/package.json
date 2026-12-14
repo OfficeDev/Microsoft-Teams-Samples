@@ -51,6 +51,7 @@
     "@types/react-router-dom": "^5.3.0"
   },
   "overrides": {
+    "node-forge": "1.4.5",
     "minimatch@3": "3.1.5",
     "path-to-regexp@<0.2.0": "0.1.13",
     "path-to-regexp@^1": "1.9.0",
