@@ -35,6 +35,7 @@
     "@fluentui/react": "^8.106.4"
   },
   "overrides": {
+    "validator": "^13.15.35",
     "tmp": "0.2.7",
     "serialize-javascript": "7.1.3",
     "cross-spawn@<7": "6.0.10",

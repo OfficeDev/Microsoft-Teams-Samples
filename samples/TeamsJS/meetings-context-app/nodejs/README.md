@@ -31,9 +31,13 @@ This sample application illustrates how to display the meeting context object in
 
 Use npm 8.3.0 or newer for client dependencies so the security overrides in `package.json` are honored.
 
-- [NodeJS](https://nodejs.org/en/)
+- [NodeJS](https://nodejs.org/en/) 20.5 or later (use a supported LTS release).
 - [dev tunnel](https://learn.microsoft.com/en-us/azure/developer/dev-tunnels/get-started?tabs=windows) or [ngrok](https://ngrok.com/) latest version or equivalent tunnelling solution
 - [Microsoft 365 Agents Toolkit for VS Code](https://marketplace.visualstudio.com/items?itemName=TeamsDevApp.ms-teams-vscode-extension) or [TeamsFx CLI](https://learn.microsoft.com/microsoftteams/platform/toolkit/teamsfx-cli?pivots=version-one)
+
+The client uses React 18 and React Router 7 to include the trailing-slash ReDoS fix.
+For its legacy UI peer dependencies, install with `npm ci --legacy-peer-deps`
+inside `client`.
 
 ## Run the app (Using Microsoft 365 Agents Toolkit for Visual Studio Code)
 

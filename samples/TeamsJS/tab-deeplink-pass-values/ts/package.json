@@ -6,6 +6,7 @@
     "start": "node dist/server.js"
   },
   "overrides": {
+    "validator": "^13.15.35",
     "path-to-regexp@<0.2.0": "0.1.13",
     "fast-loops": "1.1.4",
     "jsonwebtoken": "9.0.3",
