@@ -30,6 +30,9 @@ This sample application showcases how to utilize team and channel subscriptions 
 
 ## Prerequisites
 
+The `client` uses Create React App 5 to remove the unpatched `ip` dependency.
+Install its dependencies with `npm ci --legacy-peer-deps`.
+
 The `client` build requires Node.js 18.17+ (18.x) or 20.5+; use a supported LTS release.
 
 Use npm 8.3.0 or newer for client dependencies so the security overrides in `package.json` are honored.

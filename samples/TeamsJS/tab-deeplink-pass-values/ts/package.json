@@ -6,6 +6,7 @@
     "start": "node dist/server.js"
   },
   "overrides": {
+    "validator": "^13.15.35",
     "jsonwebtoken": "9.0.3",
     "serialize-javascript": "7.1.3",
     "cross-spawn": "7.1.1",

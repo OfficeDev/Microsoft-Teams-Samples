@@ -35,7 +35,10 @@ This sample application illustrates how to create an interactive [Side Panel](ht
 
 ## Prerequisites
 
-The `ClientApp` build requires Node.js 18.17+ (18.x) or 20.5+; use a supported LTS release.
+The `ClientApp` build requires Node.js 20.5+; use a supported LTS release.
+It uses React 18 and React Router 7 for the trailing-slash ReDoS fix, and
+Create React App 5 to remove the unpatched `ip` dependency from the development
+server. Install the client with `npm ci --legacy-peer-deps` for its legacy UI peers.
 
 Use npm 8.3.0 or newer for `ClientApp` dependencies so the security overrides in `package.json` are honored.
 

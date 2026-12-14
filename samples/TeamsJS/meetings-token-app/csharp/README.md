@@ -40,6 +40,9 @@ The Meeting Token Generator is a sample application designed to extend Microsoft
 
 ## Prerequisites
 
+The `ClientApp` uses Create React App 5 to remove the unpatched `ip` dependency.
+Install its dependencies with `npm ci --legacy-peer-deps`.
+
 - [.NET Core SDK](https://dotnet.microsoft.com/download) version 6.0
 
   determine dotnet version
