@@ -57,6 +57,8 @@
   },
   "proxy": "http://localhost:3978",
   "overrides": {
+    "brace-expansion@1": "1.1.22",
+    "brace-expansion@2": "2.1.8",
     "launch-editor": "2.14.2",
     "glob@^10": "^10.5.0",
     "serialize-javascript": "7.1.3",

@@ -5,6 +5,8 @@
   "author": "Microsoft",
   "license": "MIT",
   "overrides": {
+    "brace-expansion@1": "1.1.22",
+    "brace-expansion@2": "2.1.8",
     "braces": "3.0.3",
     "launch-editor": "2.14.2",
     "path-to-regexp@<0.2.0": "0.1.13",

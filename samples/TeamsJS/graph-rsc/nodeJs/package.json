@@ -10,6 +10,8 @@
     "build": "node build.js"
   },
   "overrides": {
+    "brace-expansion@1": "1.1.22",
+    "brace-expansion@2": "2.1.8",
     "braces": "3.0.3",
     "http-cache-semantics": "4.1.1",
     "normalize-url": "4.5.1",
