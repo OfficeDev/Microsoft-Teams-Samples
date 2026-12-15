@@ -49,6 +49,7 @@
     "env-cmd": "^10.1.0"
   },
   "overrides": {
+    "braces": "3.0.3",
     "path-to-regexp@<0.2.0": "0.1.13",
     "@babel/plugin-transform-modules-systemjs": "7.29.4",
     "serialize-javascript": "7.1.3",

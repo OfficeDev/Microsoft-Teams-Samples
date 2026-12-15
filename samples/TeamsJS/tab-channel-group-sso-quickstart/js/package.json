@@ -6,6 +6,7 @@
   },
   "private": true,
   "overrides": {
+    "launch-editor": "2.14.2",
     "glob@^10": "^10.5.0",
     "@babel/plugin-transform-modules-systemjs": "7.29.4",
     "serialize-javascript": "7.1.3",
