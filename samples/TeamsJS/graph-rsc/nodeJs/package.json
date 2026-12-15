@@ -20,7 +20,9 @@
     "form-data@^4.0.0": "4.0.6",
     "qs": "6.17.1",
     "node-fetch@^2": "2.7.0",
-    "axios": "$axios"
+    "axios": "$axios",
+    "semver@6": "^6.3.1",
+    "semver@5": "^5.7.2"
   },
   "author": "",
   "license": "ISC",

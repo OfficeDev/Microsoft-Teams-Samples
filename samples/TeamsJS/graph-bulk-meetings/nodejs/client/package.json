@@ -49,6 +49,7 @@
     "websocket-driver": "0.8.3",
     "@surma/rollup-plugin-off-main-thread": {
       "ejs": "3.1.10"
-    }
+    },
+    "minimatch@3": "3.1.5"
   }
 }
