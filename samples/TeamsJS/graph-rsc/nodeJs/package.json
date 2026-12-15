@@ -10,6 +10,11 @@
     "build": "node build.js"
   },
   "overrides": {
+    "brace-expansion@1": "1.1.22",
+    "brace-expansion@2": "2.1.8",
+    "braces": "3.0.3",
+    "http-cache-semantics": "4.1.1",
+    "normalize-url": "4.5.1",
     "path-to-regexp@<0.2.0": "0.1.13",
     "body-parser": "$body-parser",
     "jsprim@1.4.1": "1.4.2",
@@ -17,7 +22,9 @@
     "form-data@^4.0.0": "4.0.6",
     "qs": "6.17.1",
     "node-fetch@^2": "2.7.0",
-    "axios": "$axios"
+    "axios": "$axios",
+    "semver@6": "^6.3.1",
+    "semver@5": "^5.7.2"
   },
   "author": "",
   "license": "ISC",

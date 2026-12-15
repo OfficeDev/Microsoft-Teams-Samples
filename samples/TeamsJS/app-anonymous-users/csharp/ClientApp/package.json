@@ -41,6 +41,10 @@
     "node-forge": "1.4.5",
     "flatted": "3.4.2",
     "websocket-driver": "0.8.3",
-    "shell-quote": "1.11.0"
+    "shell-quote": "1.11.0",
+    "minimatch@5": "5.1.9",
+    "minimatch@3": "3.1.5",
+    "minimatch@9": "9.0.9",
+    "source-map-js": "1.2.4"
   }
 }

@@ -1,5 +1,6 @@
 {
   "overrides": {
+    "chrono-node": "2.2.4",
     "moment": "2.31.0",
     "path-to-regexp@<0.2.0": "0.1.13",
     "jsonwebtoken": "9.0.3",
