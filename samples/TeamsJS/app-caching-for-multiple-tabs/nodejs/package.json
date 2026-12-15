@@ -46,6 +46,7 @@
     "env-cmd": "^10.1.0"
   },
   "overrides": {
+    "launch-editor": "2.14.2",
     "glob@^10": "^10.5.0",
     "serialize-javascript": "7.1.3",
     "@babel/plugin-transform-modules-systemjs": "7.29.4",

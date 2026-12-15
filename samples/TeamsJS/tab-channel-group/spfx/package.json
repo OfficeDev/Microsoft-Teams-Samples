@@ -35,6 +35,9 @@
     "@fluentui/react": "^8.106.4"
   },
   "overrides": {
+    "braces": "3.0.3",
+    "micromatch": "^4.0.8",
+    "chokidar": "3.6.0",
     "validator": "^13.15.35",
     "tmp": "0.2.7",
     "serialize-javascript": "7.1.3",
