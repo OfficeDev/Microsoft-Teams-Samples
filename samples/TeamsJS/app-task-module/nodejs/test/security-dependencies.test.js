@@ -5,6 +5,21 @@ const vm = require('node:vm');
 const jwt = require('jsonwebtoken');
 const serialize = require('serialize-javascript');
 const async = require('async');
+const { EntityRecognizer } = require('botbuilder');
+
+test('BotBuilder recognizes dates and ranges with the patched chrono parser', () => {
+    const reference = new Date(2026, 0, 1, 12);
+    const date = EntityRecognizer.recognizeTime('tomorrow at 3pm', reference);
+    assert.equal(date.resolution.start.getFullYear(), 2026);
+    assert.equal(date.resolution.start.getMonth(), 0);
+    assert.equal(date.resolution.start.getDate(), 2);
+    assert.equal(date.resolution.start.getHours(), 15);
+
+    const range = EntityRecognizer.recognizeTime('January 5, 2026 from 2pm to 4pm', reference);
+    assert.equal(range.resolution.start.getHours(), 14);
+    assert.equal(range.resolution.end.getHours(), 16);
+    assert.equal(EntityRecognizer.recognizeTime('no date here', reference), undefined);
+});
 
 test('async mapValues does not turn an own __proto__ key into a prototype', async () => {
     const input = JSON.parse('{"__proto__":{"polluted":true},"team":"engineering"}');
