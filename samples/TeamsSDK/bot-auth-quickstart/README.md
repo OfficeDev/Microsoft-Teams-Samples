@@ -36,7 +36,7 @@ The bot responds to the following commands:
 
 | Language | Framework | Directory |
 |----------|-----------|-----------|
-| C# | ASP.NET Core | [dotnet/bot-auth-quickstart](dotnet/bot-auth-quickstart/README.md) |
+| C# | ASP.NET Core | [dotnet/bot-auth-quickstart](dotnet/bot-auth-quickstart/BotAuthQuickstart/README.md) |
 | TypeScript | Node.js | [nodejs/bot-auth-quickstart](nodejs/bot-auth-quickstart/README.md) |
 | Python | Python | [python/bot-auth-quickstart](python/bot-auth-quickstart/README.md) |
 
